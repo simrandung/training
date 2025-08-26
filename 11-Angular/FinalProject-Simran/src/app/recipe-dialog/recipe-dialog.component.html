@@ -1,0 +1,10 @@
+<h2 mat-dialog-title>{{ recipe.title }}</h2>
+<mat-dialog-content>
+  <img [src]="recipe.imageUrl" alt="{{ recipe.title }}" class="dialog-image" />
+  <p><strong>Category:</strong> {{ recipe.category }}</p>
+  <p><strong>Ingredients:</strong> {{ recipe.ingredients }}</p>
+  <p><strong>Instructions:</strong> {{ recipe.instructions }}</p>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Close</button>
+</mat-dialog-actions>

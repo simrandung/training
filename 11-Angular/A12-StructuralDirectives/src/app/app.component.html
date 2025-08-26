@@ -1,0 +1,10 @@
+<p *ngIf ="isLoggedIn">You are Logged :  </p>
+<ul>
+  <li *ngFor ="let fruit of fruits"> {{ fruit }}</li>
+</ul>
+
+<div [ngSwitch] = "color">
+  <p *ngSwitchCase = " 'red' ">Red selected</p>
+  <p *ngSwitchCase = "'blue'">Blue selected</p>
+  <p *ngSwitchDefault>No color selected</p>
+</div>

@@ -1,0 +1,63 @@
+>use mydb;
+switched to db mydb
+mydb>show dbs;
+-------------
+create collection
+>db.employee.insertOne({"ename":"ramesh","sal":50000})
+{
+  acknowledged: true,
+  insertedId: ObjectId('6868bc0d094bb63e7f5ed252')
+}
+> show dbs;
+admin   40.00 KiB
+config  48.00 KiB
+local   40.00 KiB
+mydb    40.00 KiB
+
+>db.employee.insertOne({"ename":"simran","sal":100000})
+>db.employee.insertOne({"ename":"piyush","sal":80000})
+>db.employee.insertOne({"ename":"ram","sal":60000})
+----------------------------------------------------
+shows all records
+----------------------------
+>db.employee.find({})
+{
+  _id: ObjectId('6868bbe5094bb63e7f5ed251'),
+  ename: 'ramesh',
+  sal: 50000
+}
+{
+  _id: ObjectId('6868bc0d094bb63e7f5ed252'),
+  ename: 'ramesh',
+  sal: 50000
+}
+{
+  _id: ObjectId('6868bc6d094bb63e7f5ed253'),
+  ename: 'ram',
+  sal: 60000
+}
+{
+  _id: ObjectId('6868bc8a094bb63e7f5ed254'),
+  ename: 'piyush',
+  sal: 80000
+}
+{
+  _id: ObjectId('6868bc97094bb63e7f5ed255'),
+  ename: 'simran',
+  sal: 100000
+}
+-------------------------------------------
+//showing only particular record
+>db.employee.findOne({},{"ename":1})
+{
+  _id: ObjectId('6868bbe5094bb63e7f5ed251'),
+  ename: 'ramesh'
+}
+---------------------------------------------
+//show collections here we have 2 collections(employee and students)
+>show collections
+<employee
+students
+---------------------
+//create db
+>use usersdb;

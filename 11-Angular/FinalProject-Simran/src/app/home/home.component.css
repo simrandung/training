@@ -1,0 +1,61 @@
+/* For the entire page background */
+body {
+  background-image: url('https://c1.wallpaperflare.com/preview/516/241/158/salad-background-food-tasty.jpg'); /* Adjust path as needed */
+  background-size: cover; /* Ensures the image covers the entire element */
+  background-repeat: no-repeat; /* Prevents image repetition */
+  background-position: center center; /* Centers the image */
+}
+
+/* For a specific container div */
+.my-background-container {
+  background-image: url('https://img.freepik.com/premium-photo/high-angle-view-food-table_1048944-13380181.jpg?semt=ais_items_boosted&w=740');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  height: 95vh; /* Example: set height for the container */
+  width: 100%;
+}
+
+.mat-card-section {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+}
+
+.circular-card {
+  width: 300px;
+  height: 200px;
+  border-radius: 40%;
+  overflow: hidden;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 0;
+}
+
+.circular-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.circular-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.circular-card mat-card-title {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,105 @@
+/* .card {
+    background-color: teal;
+    color:#fff;
+    padding: 2em 0;
+    border:0;
+    border-radius:4em 0;
+}
+
+.card-body{
+    margin:1em
+}
+
+.card-img-top{
+  margin: 0em 0em;
+  border-radius: 4em;
+}
+
+.card-img-top i{
+    font-size:3em;
+   
+} */
+ /* .card {
+    
+    /* color:#fff; */
+    
+
+/* .card-title{
+    font-size: 2em;
+}
+
+.card-subtitle{
+    font-size: 1em;
+    
+}
+.button{
+    color: black;
+    border-radius: 2em;
+} */ 
+/* .app-background{
+    background-image: linear-gradient(to right, rgba(19, 106, 228, 0), rgb(21, 103, 234));
+} */
+
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding-bottom: 200px; /* so cart table doesn't overlap */
+}
+
+.book-card {
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  background-color: #fff;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.book-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.card-body {
+  padding: 1rem;
+  text-align: center;
+}
+
+.cart-table {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  max-height: 300px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.cart-table table {
+  width: 100%;
+  font-size: 14px;
+}
+
+.cart-table th {
+  text-align: left;
+  font-weight: bold;
+}
+.btn-danger {
+  padding: 2px 8px;
+  font-size: 12px;
+}
+

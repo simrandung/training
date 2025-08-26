@@ -1,0 +1,59 @@
+Day 1: 19-06-2025
+1. HTML
+   HTML,head,title,body
+   H1,<a href>, input,div, <form action>
+   <br>,<table><span><ur><ul><img><p><hr><textarea><button>
+Task1: Registrationpage -> login page -> success page
+Task2: Hyper Link:Landing Page.html,Home.html,Contact.html
+
+2. CSS
+   <style>, rgb colors, center,<padding>,.classes
+Task-3: Hyper Link:LandingPage.html,Home.html,Contact.html
+
+3. HTML-5
+   <number>,<date>,<month>,<week>,<month>,<email>,<tel>,<audio>,<video>
+Task 4: Website using HTML5 Tags
+
+4. CSS3
+   gradient,shadow,animation, media queries
+Task5: Full project using all technologies learnt
+
+Day 2: 20-6-2025
+
+5. JavaScript
+  a.var
+  b.let
+  c.const
+  Functions(),conditions
+  if,switch
+  Loops: while(),dowhile(),for()
+  Arrays, getElementsByID
+  Events: onClick, onSubmit, onload()
+  Validations
+  Debugging
+  Exception Handling(try,catch,throw,finally)
+  Prompt, ParseInt, alert
+  Import script file, typeof
+
+6. ES6-JavaScript
+   Arrow Functions
+   Classes, Constructor
+   Inheritance, Objects
+
+7. Advance JavaScript
+  fetch(url), axios,get()
+  promises, async, await
+
+8. JSON( JavaScript Object Notation)
+  Json data : key and value pairs
+  name:"Simran",
+  age: 20
+  Array Data
+  Employee Data
+
+9. NodeJS
+   Modules: FS,http,axios,custom module, file write, file read
+   fileWriteSync, fileReadSync, renameSync
+   NodeJS with json, creation of own server
+
+Tomorrow concept exam

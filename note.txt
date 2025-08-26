@@ -1,0 +1,23 @@
+notes = [
+  {
+    title: 'Standup Meeting Summary',
+    content: 'Discussed daily tasks and blockers. Assigned frontend issues to Ravi.'
+  },
+  {
+    title: 'UI Feedback',
+    content: 'Change button color to blue. Increase padding on the dashboard cards.'
+  },
+  {
+    title: 'Leave Reminder',
+    content: 'Apply for casual leave for next Friday. Submit request by EOD today.'
+  },
+  {
+    title: 'Project Idea',
+    content: 'Build a simple intern dashboard with cards, charts, and notifications.'
+  },
+  {
+    title: 'Learning Goals',
+    content: 'Finish Angular Forms and Routing modules. Try API integration by weekend.'
+  }
+];
+

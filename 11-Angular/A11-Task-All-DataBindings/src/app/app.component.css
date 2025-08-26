@@ -1,0 +1,12 @@
+img{
+    margin-left:50%;
+    border-radius: 30%;
+}
+button{
+    color:black;
+    border-radius: 50px;
+}
+body {
+    background-color: rgb(37, 178, 216);
+    height: 100vh;
+}

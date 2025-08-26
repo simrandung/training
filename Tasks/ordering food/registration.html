@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="style2.css">
+    <title>
+        Registration page
+    </title>
+         <script>
+             function loginValidation(){                
+                var uname=document.myform.uname.value;
+                var pass = document.myform.pass.value;
+               if(uname == null || uname == ""){
+                    alert("Enter Username");
+                    return false;
+                }else if(pass.length <6){
+                    alert("Password must be at least 6 characters long")
+                    return false;
+                }   }
+      </script>
+</head>
+<h1>Register Page</h1>
+
+<body class="abc">
+    <nav>
+        <li><a id="Home" href="LandingPage.html">Home</a></li>
+    </nav>
+    </style>
+    <br>
+    <div>
+        REGISTER HERE!
+        <br><br>
+        <form name="myform" action="Login.html" onsubmit="return loginValidation()" >
+            ENTER YOUR NAME :
+            <input type="NAME" name="NAME" placeholder="Name" autofocus><br><br>
+            ENTER YOUR GMAIL :
+            <input type="email" placeholder="Gamil" list="email" name="NAME"><br><br>
+            ENTER YOUR PH NUMBER :
+            <input type="tel" placeholder="PH Number" pattern="[0-9]{10}" name="NAME"><br><br>
+            User Name:<br><input type="text" name="uname" placeholder="User Name"><br>
+            Password :<br><input type="password" name="pass" placeholder="Password"><br>
+            Confirm Password :<br><input type="password" name="cpass" placeholder="Confim Password"><br>
+            <br>
+            <input id="sub" type="SUBMIT">
+        </form>
+    </div>
+
+</body>
+
+</html>

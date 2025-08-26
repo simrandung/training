@@ -1,0 +1,26 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Spaghetti Carbonara",
+      "category": "Non-Vegetarian",
+      "imageUrl": "https://images.immediate.co.uk/production/volatile/sites/30/2018/07/RedPepperAnchovySpaghetti-copy-1dec261.jpg",
+      "ingredients": "Spaghetti,Eggs,Pancetta,Parmesan Cheese, oil",
+      "instructions": "Boil pasta. Fry pancetta. Mix eggs and cheese. Combine."
+    },
+    {
+      "id": "2",
+      "title": "Guacamole",
+      "category": "Vegetarain",
+      "imageUrl": "https://i0.wp.com/live.staticflickr.com/65535/48312184476_80434e85f6_h.jpg?resize=640%2C800&ssl=1",
+      "ingredients": [
+        "Avocados",
+        "Lime Juice",
+        "Onions",
+        "Tomatoes",
+        "Salt"
+      ],
+      "instructions": "Mash avocados, mix all ingredients, and serve fresh."
+    }
+  ]
+}

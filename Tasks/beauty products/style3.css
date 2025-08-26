@@ -1,0 +1,253 @@
+body {
+  background-image: url("BG.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #6f6666;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+/* SCROLL TEXT */
+#scroll {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* CARD CONTAINER */
+.categories .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  margin-top:300px
+}
+
+/* FLIP CARD BASE */
+.flip-card {
+  background-color: transparent;
+  width: 100%;
+  height: 300px;
+  perspective: 1000px;
+}
+
+/* INNER ROTATING PART */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease-in-out;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* FRONT & BACK FACE */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.flip-card-front {
+  background: white;
+  color: black;
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.flip-card-front h3,
+.flip-card-front p {
+  margin: 5px 0;
+}
+
+.flip-card-back {
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.flip-card-back h3 {
+  font-size: 20px;
+}
+
+.flip-card-back p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* BUTTON STYLE */
+button {
+  background-color: black;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  width: 120px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button a {
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.box {
+  perspective: 1000px; /* Needed for 3D flip */
+}
+
+.inner-box {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.box:hover .inner-box {
+  transform: rotateY(180deg);
+}
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: .5rem;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.back {
+  background: #f8f8f8;
+  transform: rotateY(180deg);
+}
+
+.front img {
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: black;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100px;
+  margin-top: 10px;
+}
+
+button a {
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+}
+.front {
+  background: #ffffff; /* clean white front */
+}
+
+.back {
+  background: #ffe0f0; /* soft pink back */
+  transform: rotateY(180deg);
+}
+
+.box:hover .inner-box {
+  transform: rotateY(180deg);
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.7); /* pink glow on flip */
+}
+
+button {
+  background-color: #e91e63; /* dark pink */
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button a {
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.inner-box {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  transform-style: preserve-3d;
+  transition: transform 0.8s, box-shadow 0.8s;
+}
+
+.front, .back {
+  border-radius: .5rem;
+  box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+}
+

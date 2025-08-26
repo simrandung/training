@@ -1,0 +1,8 @@
+<!-- src/app/app.component.html -->
+<button (click)="add()">Add Employee</button>
+<ul>
+  <li *ngFor="let emp of employees$ | async">
+    {{ emp.name }} - {{ emp.position }}
+    <button (click)="remove(emp.id)">Remove</button>
+  </li>
+</ul>

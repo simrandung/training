@@ -1,0 +1,32 @@
+{
+  "accounts": [
+    {
+      "accountHolderName": "Sagar",
+      "accountNumber": "ACC001",
+      "balance": 1500.757,
+      "accountType": "Savings",
+      "id": "1"
+    },
+    {
+      "id": "0767",
+      "accountHolderName": "Ram Kumar",
+      "accountNumber": "473564r95",
+      "balance": 10000000,
+      "accountType": "Checking"
+    },
+    {
+      "id": "28e1",
+      "accountHolderName": "RAMESH",
+      "accountNumber": "1111",
+      "balance": 1111,
+      "accountType": "Credit"
+    },
+    {
+      "id": "dede",
+      "accountHolderName": "Piyush",
+      "accountNumber": "123456789",
+      "balance": 12000,
+      "accountType": "Credit"
+    }
+  ]
+}

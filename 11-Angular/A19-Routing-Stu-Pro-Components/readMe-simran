@@ -1,0 +1,4 @@
+// did routing
+
+// import in app.router.module.ts
+// without <router-outlet> it will not work

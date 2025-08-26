@@ -1,0 +1,137 @@
+<mat-tab-group>
+    <mat-tab label="All Jobs">
+
+        <div class="job-container">
+            <mat-card *ngFor="let job of jobPostings" class="job-card mat-elevation-z4">
+                <mat-card-header>
+                    <mat-card-title class="title">{{ job.title }}</mat-card-title>
+                    <mat-card-subtitle class="subtitle">{{ job.companyName }}</mat-card-subtitle>
+                </mat-card-header>
+
+                <mat-card-content>
+                    <div class="chips">
+                        <mat-chip color="primary" selected>{{ job.salary }}</mat-chip>
+                        <mat-chip color="accent" selected>{{ job.location }}</mat-chip>
+                        <mat-chip color="warn" selected>{{ job.timings }}</mat-chip>
+                    </div>
+
+                    <p><strong>Eligibility:</strong> {{ job.eligibilityCriteria }}</p>
+                    <p><strong>Roles & Responsibilities:</strong> {{ job.rolesAndResponsibilities }}</p>
+                </mat-card-content>
+
+                <mat-card-actions align="end">
+                    <button mat-raised-button color="primary" (click)="openDialog(job)">Apply
+                        Now</button>
+                </mat-card-actions>
+            </mat-card>
+        </div>
+    </mat-tab>
+
+
+    <mat-tab label="Full Stack">
+        <div class="job-container">
+            <mat-card *ngFor="let job of jobPostings" class="job-card mat-elevation-z3">
+                <div *ngIf="job.title.toLowerCase().includes('full stack')">
+                    <mat-card-header>
+                        <mat-card-title class="title">{{ job.title }}</mat-card-title>
+                        <mat-card-subtitle class="subtitle">{{ job.companyName }}</mat-card-subtitle>
+                    </mat-card-header>
+
+                    <mat-card-content>
+                        <div class="chips">
+                            <mat-chip color="primary" selected>{{ job.salary }}</mat-chip>
+                            <mat-chip color="accent" selected>{{ job.location }}</mat-chip>
+                            <mat-chip color="warn" selected>{{ job.timings }}</mat-chip>
+                        </div>
+
+                        <p><strong>Eligibility:</strong> {{ job.eligibilityCriteria }}</p>
+                        <p><strong>Roles & Responsibilities:</strong> {{ job.rolesAndResponsibilities }}</p>
+                    </mat-card-content>
+
+                    <mat-card-actions align="end">
+                        <button mat-raised-button color="primary" (click)="openDialog(job)">Apply Now</button>
+                    </mat-card-actions>
+                </div>
+            </mat-card>
+        </div>
+    </mat-tab>
+
+
+
+
+
+    <mat-tab label="Data Engineer">
+        <div class="job-container">
+            <mat-card *ngFor="let job of jobPostings" class="job-card mat-elevation-z3">
+                <div *ngIf="job.title.toLowerCase().includes('data engineer')">
+                    <mat-card-header>
+                        <mat-card-title class="title">{{ job.title }}</mat-card-title>
+                        <mat-card-subtitle class="subtitle">{{ job.companyName }}</mat-card-subtitle>
+                    </mat-card-header>
+
+                    <mat-card-content>
+                        <div class="chips">
+                            <mat-chip color="primary" selected>{{ job.salary }}</mat-chip>
+                            <mat-chip color="accent" selected>{{ job.location }}</mat-chip>
+                            <mat-chip color="warn" selected>{{ job.timings }}</mat-chip>
+                        </div>
+
+                        <p><strong>Eligibility:</strong> {{ job.eligibilityCriteria }}</p>
+                        <p><strong>Roles & Responsibilities:</strong> {{ job.rolesAndResponsibilities }}</p>
+                    </mat-card-content>
+
+                    <mat-card-actions align="end">
+                        <button mat-raised-button color="primary" (click)="openDialog(job)">Apply Now</button>
+                    </mat-card-actions>
+                </div>
+            </mat-card>
+        </div>
+    </mat-tab>
+
+    <mat-tab label="Search Jobs">
+        <div class="p-3">
+            <mat-form-field appearance="outline" class="w-100">
+                <mat-label>Search job title, company, location or responsibility</mat-label>
+                <input matInput [(ngModel)]="searchText" placeholder="e.g., Data Engineer, Bangalore" />
+            </mat-form-field>
+
+            <div *ngIf="searchText && getfilteredJobs().length === 0" class="text-center text-danger mt-3">
+                <strong>No matching jobs found.</strong>
+            </div>
+
+            <div class="job-container mt-3">
+                <mat-card *ngFor="let job of getfilteredJobs()" class="job-card mat-elevation-z3">
+                    <mat-card-header>
+                        <mat-card-title>{{ job.title }}</mat-card-title>
+                        <mat-card-subtitle>{{ job.companyName }}</mat-card-subtitle>
+                    </mat-card-header>
+
+                    <mat-card-content>
+                        <div class="chips">
+                            <mat-chip color="primary">{{ job.salary }}</mat-chip>
+                            <mat-chip color="accent">{{ job.location }}</mat-chip>
+                            <mat-chip color="warn">{{ job.timings }}</mat-chip>
+                        </div>
+                        <p><strong>Eligibility:</strong> {{ job.eligibilityCriteria }}</p>
+                        <p><strong>Roles & Responsibilities:</strong> {{ job.rolesAndResponsibilities }}</p>
+                    </mat-card-content>
+
+                    <mat-card-actions>
+                        <button mat-raised-button color="primary" (click)="openDialog(job)">Apply Now</button>
+                    </mat-card-actions>
+                </mat-card>
+            </div>
+        </div>
+    </mat-tab>
+
+
+</mat-tab-group>
+
+
+
+
+<!-- <div class="d-flex justify-content-center mt-4">
+    <mat-paginator [length]="jobPostings.length" [pageSize]="pageSize" [pageSizeOptions]="[5, 10, 25, 100]"
+        (page)="onPageChange($event)">
+    </mat-paginator>
+</div> -->

@@ -1,0 +1,25 @@
+/* You might want to import Angular Material's default styles if they aren't already */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif; /* Using Inter font */
+  background-color: #e0e0e0; /* Light gray background */
+  color: #333;
+}
+
+.container {
+  padding: 20px;
+  display: flex;
+  justify-content: center; /* Center the content horizontally */
+  align-items: flex-start; /* Align content to the top */
+  min-height: calc(100vh - 64px); /* Full height minus toolbar height */
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

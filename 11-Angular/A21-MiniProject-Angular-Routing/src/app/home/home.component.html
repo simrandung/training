@@ -1,0 +1,103 @@
+
+
+
+<div class="jumbotron text-center text-white p-5" style="background: url('../assets/images/bg.png') center center / cover no-repeat; height:500px">
+  <h1 class="text">Welcome to Pustak</h1>
+  <p>The easiest way to find any book.</p>
+
+  <div class="d-flex justify-content-center">
+    <input type="text" class="form-control w-50 d-inline-block" placeholder="Search books...">
+    <button class="btn btn-primary ml-2">Search</button>
+  </div>
+</div>
+
+<h2 class="heading">Famous Writters</h2>
+ <section class="categories" id="categories">
+  <div class="categories box-container" id="categories">
+    <div class="box">
+      <div class="inner-box">
+        <div class="front">
+          <img src="assets/images/img1.jpg" alt="" width="150" height="120">
+          <h3>J.K. Rowling</h3>
+        </div>
+        <div class="back">
+          <p>Author of the globally acclaimed “Harry Potter” series, Rowling redefined modern fantasy fiction</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="inner-box">
+        <div class="front">
+          <img src="assets/images/img2.jpg" alt="Foundation" width="150" height="120">
+          <h3>Chetan Bhagat</h3>
+        </div>
+        <div class="back">
+          <p>Popular Indian author of books like “Five Point Someone” and “2 States”, known for youth-centered stories.
+</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="inner-box">
+        <div class="front">
+          <img src="assets/images/img3.jpg" alt="Mascara" width="150" height="120">
+          <h3>Rabindranath Tagore</h3>
+        </div>
+        <div class="back">
+          <p>First Asian Nobel laureate in Literature. His poetry and stories reflect deep humanism and emotion.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="inner-box">
+        <div class="front">
+          <img src="assets/images/img4.jpg" alt="Blush" width="150" height="120">
+          <h3>Jane Austen</h3>
+        </div>
+        <div class="back">
+          <p>A literary legend, Austen is best known for “Pride and Prejudice” and sharp social commentary.</p>
+        </div>
+      </div>
+    </div>
+
+            <!-- Add more flip-cards as needed -->
+
+        </div>
+    </section>
+
+
+<!-- Genre Card Section -->
+<div class="card text-center mb-4 shadow-sm custom-quote">
+  <div class="card-body">
+    <h4 class="card-title">Not sure what to read?</h4>
+    <p class="card-text">Browse books by genre: Romance, Fiction, Thriller, Mystery, or Self-help.</p>
+    <a routerLink="/books" class="btn btn-outline-dark">View All Genres</a>
+  </div>
+</div>
+
+<!-- Optional: Popular Books Section -->
+<div class="container mb-5">
+  <h3 class="mb-4">🔥 Popular Genres</h3>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let genre of genres">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">{{ genre.name }}</h5>
+          <p class="card-text">{{ genre.description }}</p>
+          <a routerLink="/books" class="btn btn-sm btn-outline-dark">Explore</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Call to Action or Quote -->
+<div class="text-center p-4 mt-5 custom-quote">
+  <blockquote class="blockquote">
+    <p class="mb-0">"A reader lives a thousand lives before he dies."</p>
+    <footer class="blockquote-footer mt-2">George R.R. Martin</footer>
+  </blockquote>
+</div>

@@ -1,0 +1,33 @@
+<h2>Bank Account Management</h2>
+
+<form (ngSubmit)="saveAccount()">
+  <input [(ngModel)]="currentAccount.holderName" name="holderName" placeholder="Holder Name" required>
+  <input [(ngModel)]="currentAccount.accountNumber" name="accountNumber" placeholder="Account Number" required>
+  <input [(ngModel)]="currentAccount.balance" name="balance" type="number" placeholder="Balance" required>
+  <input [(ngModel)]="currentAccount.branch" name="branch" placeholder="Branch" required>
+  <button type="submit">{{ isEdit ? 'Update' : 'Add' }} Account</button>
+</form>
+
+<table border="1" style="margin-top: 20px;">
+  <thead>
+    <tr>
+      <th>Holder</th>
+      <th>Account Number</th>
+      <th>Balance</th>
+      <th>Branch</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let acc of accounts">
+      <td>{{ acc.holderName }}</td>
+      <td>{{ acc.accountNumber }}</td>
+      <td>{{ acc.balance }}</td>
+      <td>{{ acc.branch }}</td>
+      <td>
+        <button (click)="editAccount(acc)">Edit</button>
+        <button (click)="deleteAccount(acc.id!)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

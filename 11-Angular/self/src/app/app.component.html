@@ -1,0 +1,19 @@
+    <h1>Login Form</h1>
+    
+    <div class="container">
+
+    <form (ngSubmit)="onSubmit()" class="box">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" [(ngModel)]="username" required>
+      <br>
+      <br>
+      <label for ="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+      <br>
+      <br>
+      <button type="submit">Submit</button>
+    </form>
+    </div>
+    <div *ngIf="submittedUsername">
+      <h2>Welcome, {{ submittedUsername }}!</h2>
+    </div>

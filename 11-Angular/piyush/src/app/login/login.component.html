@@ -1,0 +1,32 @@
+<mat-card class="login-card">
+    <h2>Login</h2>
+    <form [formGroup]="loginform" (ngSubmit)="onSubmit()">
+        <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Email</mat-label>
+            <input matInput formControlName="email" placeholder="Enter your email" />
+            <mat-error *ngIf="loginform.get('email')?.hasError('required')">
+                Email is required
+            </mat-error>
+            <mat-error *ngIf="loginform.get('email')?.hasError('email')">
+                Please enter a valid email
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Password</mat-label>
+            <input matInput type="password" formControlName="password" placeholder="Enter your password" />
+            <mat-error *ngIf="loginform.get('password')?.hasError('required')">
+                Password is required
+            </mat-error>
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" type="submit">
+            Login
+        </button>
+
+        <span>
+            <a routerLink="/">Create an Account</a>
+        </span>
+    </form>
+</mat-card>
+<router-outlet></router-outlet>

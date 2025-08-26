@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Developer",
+    "companyName": "TechNova Solutions",
+    "salary": "₹900,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Bangalore",
+    "timings": "Remote"
+  },
+  {
+    "id": 2,
+    "title": "Full Stack Developer",
+    "companyName": "InnoTech Labs",
+    "salary": "₹1200,000 - ₹1300,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Mumbai",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "companyName": "ZetaCore",
+    "salary": "₹900,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Chennai",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 4,
+    "title": "Full Stack Developer",
+    "companyName": "CodeWaves",
+    "salary": "₹800,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Chennai",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "companyName": "DevSpark",
+    "salary": "₹1200,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Ahmedabad",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 6,
+    "title": "Full Stack Developer",
+    "companyName": "SoftBridge",
+    "salary": "₹1000,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Pune",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 7,
+    "title": "Full Stack Developer",
+    "companyName": "StackX Innovations",
+    "salary": "₹1100,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Pune",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 8,
+    "title": "Full Stack Developer",
+    "companyName": "BinaryCloud",
+    "salary": "₹800,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Bangalore",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 9,
+    "title": "Full Stack Developer",
+    "companyName": "PixelMatter",
+    "salary": "₹900,000 - ₹1300,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Chennai",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 10,
+    "title": "Full Stack Developer",
+    "companyName": "QuantumSoft",
+    "salary": "₹1000,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Bangalore",
+    "timings": "Remote"
+  },
+  {
+    "id": 11,
+    "title": "Full Stack Developer",
+    "companyName": "NextLoop",
+    "salary": "₹1100,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Ahmedabad",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 12,
+    "title": "Full Stack Developer",
+    "companyName": "BrightApps",
+    "salary": "₹1200,000 - ₹1300,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Hyderabad",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 13,
+    "title": "Full Stack Developer",
+    "companyName": "WebNest",
+    "salary": "₹900,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Delhi",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 14,
+    "title": "Full Stack Developer",
+    "companyName": "CoreFlick",
+    "salary": "₹1100,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Mumbai",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 15,
+    "title": "Full Stack Developer",
+    "companyName": "ScriptHive",
+    "salary": "₹1200,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Delhi",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 16,
+    "title": "Full Stack Developer",
+    "companyName": "SkyNetics",
+    "salary": "₹900,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Hyderabad",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 17,
+    "title": "Full Stack Developer",
+    "companyName": "FusionStack",
+    "salary": "₹800,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Chennai",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 18,
+    "title": "Full Stack Developer",
+    "companyName": "MetaSoft",
+    "salary": "₹900,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Mumbai",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 19,
+    "title": "Full Stack Developer",
+    "companyName": "RapidLogic",
+    "salary": "₹1200,000 - ₹1300,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Noida",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 20,
+    "title": "Full Stack Developer",
+    "companyName": "CodeZen",
+    "salary": "₹800,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Hyderabad",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 21,
+    "title": "Full Stack Developer",
+    "companyName": "AppWorks",
+    "salary": "₹800,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Ahmedabad",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 22,
+    "title": "Full Stack Developer",
+    "companyName": "XploreTech",
+    "salary": "₹1100,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Bangalore",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 23,
+    "title": "Full Stack Developer",
+    "companyName": "NeuraSoft",
+    "salary": "₹900,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Kolkata",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 24,
+    "title": "Full Stack Developer",
+    "companyName": "BlueSyntax",
+    "salary": "₹1000,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Hyderabad",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 25,
+    "title": "Full Stack Developer",
+    "companyName": "AlphaMind",
+    "salary": "₹1200,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS or equivalent, experience with MERN or MEAN stack",
+    "rolesAndResponsibilities": "Develop and maintain full-stack web applications, collaborate with cross-functional teams, optimize performance.",
+    "location": "Delhi",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 26,
+    "title": "Data Engineer",
+    "companyName": "DataEdge Analytics",
+    "salary": "₹900,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Bangalore",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 27,
+    "title": "Data Engineer",
+    "companyName": "NextGen AI",
+    "salary": "₹900,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Remote",
+    "timings": "Remote"
+  },
+  {
+    "id": 28,
+    "title": "Data Engineer",
+    "companyName": "SmartCloud India",
+    "salary": "₹900,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Pune",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 29,
+    "title": "Data Engineer",
+    "companyName": "Insightful Data",
+    "salary": "₹1200,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Chennai",
+    "timings": "Remote"
+  },
+  {
+    "id": 30,
+    "title": "Data Engineer",
+    "companyName": "StreamForge",
+    "salary": "₹900,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Chennai",
+    "timings": "Remote"
+  },
+  {
+    "id": 31,
+    "title": "Data Engineer",
+    "companyName": "DataBridge",
+    "salary": "₹1200,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Kolkata",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 32,
+    "title": "Data Engineer",
+    "companyName": "InfoAxis",
+    "salary": "₹1200,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Chennai",
+    "timings": "Remote"
+  },
+  {
+    "id": 33,
+    "title": "Data Engineer",
+    "companyName": "CloudScalers",
+    "salary": "₹1300,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Mumbai",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 34,
+    "title": "Data Engineer",
+    "companyName": "BitWise Data",
+    "salary": "₹1200,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Delhi",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 35,
+    "title": "Data Engineer",
+    "companyName": "ZenData",
+    "salary": "₹1100,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Hyderabad",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 36,
+    "title": "Data Engineer",
+    "companyName": "TrueStats",
+    "salary": "₹1300,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Remote",
+    "timings": "9:30 AM - 6:30 PM"
+  },
+  {
+    "id": 37,
+    "title": "Data Engineer",
+    "companyName": "DataFlick",
+    "salary": "₹1000,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Bangalore",
+    "timings": "Shift-based"
+  },
+  {
+    "id": 38,
+    "title": "Data Engineer",
+    "companyName": "DeepData Tech",
+    "salary": "₹900,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Hyderabad",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 39,
+    "title": "Data Engineer",
+    "companyName": "QuantLabs",
+    "salary": "₹1000,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Chennai",
+    "timings": "Remote"
+  },
+  {
+    "id": 40,
+    "title": "Data Engineer",
+    "companyName": "CubeMetrics",
+    "salary": "₹1100,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Bangalore",
+    "timings": "Remote"
+  },
+  {
+    "id": 41,
+    "title": "Data Engineer",
+    "companyName": "SkyData Systems",
+    "salary": "₹1100,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Bangalore",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 42,
+    "title": "Data Engineer",
+    "companyName": "ETLify",
+    "salary": "₹1300,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Hyderabad",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 43,
+    "title": "Data Engineer",
+    "companyName": "ByteInsights",
+    "salary": "₹1000,000 - ₹1800,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Delhi",
+    "timings": "Remote"
+  },
+  {
+    "id": 44,
+    "title": "Data Engineer",
+    "companyName": "TensorGrid",
+    "salary": "₹1200,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Pune",
+    "timings": "Remote"
+  },
+  {
+    "id": 45,
+    "title": "Data Engineer",
+    "companyName": "Axiom Analytics",
+    "salary": "₹900,000 - ₹1700,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Ahmedabad",
+    "timings": "10 AM - 7 PM"
+  },
+  {
+    "id": 46,
+    "title": "Data Engineer",
+    "companyName": "InfoGrove",
+    "salary": "₹1000,000 - ₹1400,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Noida",
+    "timings": "Flexible hours"
+  },
+  {
+    "id": 47,
+    "title": "Data Engineer",
+    "companyName": "ClarityIQ",
+    "salary": "₹1300,000 - ₹1600,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Ahmedabad",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 48,
+    "title": "Data Engineer",
+    "companyName": "DataVista",
+    "salary": "₹1100,000 - ₹1500,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Kolkata",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 49,
+    "title": "Data Engineer",
+    "companyName": "PipeFlow AI",
+    "salary": "₹1000,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Kolkata",
+    "timings": "9 AM - 6 PM"
+  },
+  {
+    "id": 50,
+    "title": "Data Engineer",
+    "companyName": "NodeGraph",
+    "salary": "₹900,000 - ₹1900,000",
+    "eligibilityCriteria": "B.E/B.Tech in CS/IT, strong SQL, Python, ETL and Big Data tools experience",
+    "rolesAndResponsibilities": "Design and manage scalable data pipelines, ensure data quality, collaborate with analytics teams.",
+    "location": "Hyderabad",
+    "timings": "10 AM - 7 PM"
+  }
+]

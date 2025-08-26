@@ -1,0 +1,38 @@
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Vegi Market</title>
+    <script>
+        function validateForm() {
+            var uname = document.getElementById("uname").value.trim();
+            var pass = document.getElementById("pass").value.trim();
+
+            if (uname === "") {
+                alert("Username cannot be blank!");
+                return false;
+            }
+
+            if (pass.length !== 6) {
+                alert("Password must be exactly 6 characters long!");
+                return false;
+            }
+
+            alert("Login successful!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+    <nav>
+        <li><a id="Home" href="Veggi-Home.html">Home</a></li>
+    </nav>
+
+    <div id="style">
+        <h3>SIGN IN!</h3>
+        User Name:<br><input type="text" id="uname" name="uname" placeholder="User Name"><br><br>
+        Password:<br><input type="password" id="pass" name="pass" placeholder="Password"><br><br>
+        <input id="sub" type="submit" value="Submit" onclick="return validateForm();">
+    </div>
+</body>
+</html>

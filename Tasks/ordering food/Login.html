@@ -1,0 +1,39 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>
+        Snakes Shuttle
+    </title>
+     <script>
+             function loginValidation(){                
+                var uname=document.myform.uname.value;
+                var pass = document.myform.pass.value;
+               if(uname == null || uname == ""){
+                    alert("Enter Username");
+                    return false;
+                }else if(pass.length <6){
+                    alert("Password must be at least 6 characters long")
+                    return false;
+                }   }
+      </script>
+</head>
+
+<body>
+    <nav>
+        
+            <li><a id="Home" href="LandingPage.html">Home</a></li>
+        
+    </nav>
+
+    <div id="style">
+        <h3>SIGN IN!</h3>
+        <form name="myform" action="LandingPage.html" onsubmit="return loginValidation()">
+        User Name:<br><input type="text" name="uname" placeholder="User Name" autofocus><br><br>
+        Password:<br><input type="password" name="pass" placeholder="Password"><br><br>
+        <input id="sub" type="submit">
+        </form>
+    </div>
+</body>
+
+</html>

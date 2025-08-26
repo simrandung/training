@@ -1,0 +1,29 @@
+<div class="banner">
+    <h1>Discover Delicious Recipes</h1>
+    <input [(ngModel)]="searchQuery" (input)="filterRecipes()" placeholder="Search recipes..." />
+</div>
+
+<div class="categories">
+    <button (click)="selectedCategory = 'All'; filterRecipes()">All</button>
+    <button (click)="selectedCategory = 'Vegetarian'; filterRecipes()">Vegetarian</button>
+    <button (click)="selectedCategory = 'Non-Vegetarian'; filterRecipes()">Non-Vegetarian</button>
+    <button (click)="selectedCategory = 'Vegan'; filterRecipes()">Vegan</button>
+</div>
+
+<div class="recipe-container">
+  <mat-card class="recipe-card" *ngFor="let recipe of filterRecipes()" (click)="openRecipeDialog(recipe)">
+    <div class="card-content">
+      <div class="image-container">
+        <img [src]="recipe.imageUrl" alt="{{ recipe.title }}" />
+      </div>
+      <div class="text-container">
+        <h3>{{ recipe.title }}</h3>
+        <p><strong>Category:</strong> {{ recipe.category }}</p>
+        <p><strong>Ingredients:</strong> {{ recipe.ingredients }}</p>
+        <p><strong>Instructions:</strong> {{ recipe.instructions }}</p>
+      </div>
+    </div>
+  </mat-card>
+</div>
+
+

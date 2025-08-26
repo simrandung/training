@@ -1,0 +1,92 @@
+<html>
+<head>
+  <link rel="stylesheet" href="style2.css">
+  <title>Register Page</title>
+  <script>
+    function validateRegister() {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const uname = document.getElementById("uname").value.trim();
+      const pass = document.getElementById("pass").value.trim();
+      const cpass = document.getElementById("cpass").value.trim();
+
+      if (name === "") {
+        alert("Name cannot be blank!");
+        return false;
+      }
+
+      if (email === "") {
+        alert("Email cannot be blank!");
+        return false;
+      }
+
+      if (!/^[0-9]{10}$/.test(phone)) {
+        alert("Phone number must be 10 digits!");
+        return false;
+      }
+
+      if (uname === "") {
+        alert("Username cannot be blank!");
+        return false;
+      }
+
+      if (pass === "") {
+        alert("Password cannot be blank!");
+        return false;
+      }
+
+      if (pass !== cpass) {
+        alert("Passwords do not match!");
+        return false;
+      }
+
+      alert("Registration Successful!");
+      window.location.href = "Veggi-Login.html";
+      return false;
+    }
+  </script>
+</head>
+
+<body>
+  <nav>
+    <li><a id="Home" href="Veggi-Home.html">Home</a></li>
+  </nav>
+
+ <div class="container">
+  <div class="image-side"></div>
+
+  <div class="form-side">
+    <div class="form-box">
+      <h1>Register Page</h1>
+
+      <form action="login.html" onsubmit="return validateRegister();">
+        <p>CREATE USERNAME & PASSWORD:</p>
+        <p>REGISTER HERE!</p>
+
+        ENTER YOUR NAME :
+        <input type="text" id="name" name="name" placeholder="Name"><br>
+
+        ENTER YOUR GMAIL :
+        <input type="email" id="email" name="email" placeholder="Gmail"><br>
+
+        ENTER YOUR PH NUMBER :
+        <input type="text" id="phone" name="phone" placeholder="Phone Number"><br>
+
+        User Name:
+        <input type="text" id="uname" name="uname" placeholder="User Name"><br>
+
+        Password:
+        <input type="password" id="pass" name="pass" placeholder="Password"><br>
+
+        Confirm Password:
+        <input type="password" id="cpass" name="cpass" placeholder="Confirm Password"><br>
+
+        <input id="sub" type="submit" value="Register">
+      </form>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

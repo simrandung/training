@@ -1,0 +1,61 @@
+<h1><u>News Information</u></h1><br>
+<h2>
+    <a  (click)='newsapicall()'>NewsAPI</a>
+</h2>
+
+
+<br>
+<div class="container card" *ngFor="let obj of value?.articles">
+
+<!--<div class="container" *ngFor="let obj of value.articles" class="card"> -->
+    <div class="row">
+        <h2>
+        <div class="col" style="font-weight: 900; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif">
+           <u>{{obj.title}}</u> 
+        </div>
+    </h2>
+    </div>
+    <h4>
+    <div class="row">
+        <div class="col" >
+           <p style=" font-size: medium;color: salmon;">Author :   {{obj.author}}</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <p style=" font-size: medium;color: coral;">Published date : {{obj.publishedAt}}</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <p>Description :   {{obj.description}}</p>
+        </div>
+    </div>
+
+    
+
+    <div class="row">
+        <div class="col">
+            <p>content: {{obj.content}}</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+        <p>Source name : {{obj.source.name}}</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <img src="{{obj.urlToImage}}" alt="">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+           URL : <a style="color: blue;">{{obj.url}}</a>
+        </div>
+    </div>
+</h4>
+</div>

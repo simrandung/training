@@ -1,0 +1,42 @@
+<mat-card class="login-card">
+    <h2>Contact us</h2>
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+        <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Email</mat-label>
+            <input matInput formControlName="email" placeholder="Enter your email" />
+            <mat-error *ngIf="contactForm.get('email')?.hasError('required')">
+                Email is required
+            </mat-error>
+            <mat-error *ngIf="contactForm.get('email')?.hasError('email')">
+                Please enter a valid email
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Username</mat-label>
+            <input matInput type="username" formControlName="username" placeholder="Enter your Username" />
+            <mat-error *ngIf="contactForm.get('username')?.hasError('required')">
+                Username is required
+            </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Message</mat-label>
+            <textarea matInput formControlName="query" rows="5" required></textarea>
+            <mat-error *ngIf="contactForm.get('query')?.hasError('required')">
+                Message is required
+            </mat-error>
+            <mat-error *ngIf="contactForm.get('query')?.hasError('minlength')">
+                Minimum 20 characters required
+            </mat-error>
+        </mat-form-field>
+
+        <div class="btn">
+            <button mat-raised-button color="primary" type="submit">
+                Submit
+            </button>
+        </div>
+
+
+    </form>
+</mat-card>

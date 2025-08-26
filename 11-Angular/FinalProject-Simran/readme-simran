@@ -1,0 +1,21 @@
+project --> port 4200
+-----------------------------------------------
+created db.json
+npm install -g json-server
+json-server --watch db.json --port 3000
+------------------------------------------------
+service --> recipe
+------------------------------------------------
+schema --> recipe.model.ts
+-------------------------------------------------
+components 
+->layout(sidenav)
+->home
+->register
+->contact
+->about
+->recipe(list all recipe)
+->add-recipe(crud operations)
+
+
+

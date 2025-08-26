@@ -1,0 +1,25 @@
+sidenav
+home
+about
+recipe-list
+recipe-form
+recipe-detail
+----------------------
+services
+recipe
+-----------------
+models
+recipe.model.ts----->for schema
+-------------
+server data
+db.json
+recipes data
+id
+title
+category
+ingredients
+instructions
+image
+
+
+

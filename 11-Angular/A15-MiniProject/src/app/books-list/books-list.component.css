@@ -1,0 +1,43 @@
+/* .card {
+    background-color: teal;
+    color:#fff;
+    padding: 2em 0;
+    border:0;
+    border-radius:4em 0;
+}
+
+.card-body{
+    margin:1em
+}
+
+.card-img-top{
+  margin: 0em 0em;
+  border-radius: 4em;
+}
+
+.card-img-top i{
+    font-size:3em;
+   
+} */
+ .card {
+    
+    /* color:#fff; */
+    
+}
+
+.card-title{
+    font-size: 2em;
+}
+
+.card-subtitle{
+    font-size: 1em;
+    
+}
+.button{
+    color: black;
+    border-radius: 2em;
+}
+/* .app-background{
+    background-image: linear-gradient(to right, rgba(19, 106, 228, 0), rgb(21, 103, 234));
+} */
+

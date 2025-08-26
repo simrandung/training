@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #ffcc80, #ffe0b2);
+  height: 100vh;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.image-side {
+  width: 40%;
+  background: url("img4.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+.form-side {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(239, 243, 244, 0.9);
+}
+
+.form-box {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#sub {
+  background-color: rgb(9, 232, 57);
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+#Home {
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}

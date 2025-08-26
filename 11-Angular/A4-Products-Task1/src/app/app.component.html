@@ -1,0 +1,16 @@
+<h1>Products Information</h1>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Product Name</th>
+    <th>Product Price</th>
+  </tr>
+  <tr *ngFor ="let product of products">
+    <td>{{product.id}}</td>
+    <td>{{product.productName}}</td>
+    <td>{{product.productPrice}}</td>
+  </tr>
+</table>
+<p>{{getGreeting()}}</p>
+<p>Today's date is {{getCurrentDate()}}</p>

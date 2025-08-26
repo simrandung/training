@@ -1,0 +1,13 @@
+<p>products works!</p>
+<h1>Products information</h1>
+<table>
+    <tr>
+        <th>Product ID</th>
+        <th>Product Name</th>
+    </tr>
+    <tr *ngFor="let product of products">
+        <td>{{product.productno}}</td>
+        <td>{{product.productname}}</td>
+
+    </tr>
+</table>

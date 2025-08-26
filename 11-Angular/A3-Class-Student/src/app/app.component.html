@@ -1,0 +1,16 @@
+<h1>Student Information</h1>
+
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Student Name</th>
+    <th>Roll No</th>
+  </tr>
+  <tr *ngFor ="let student of students">
+    <td>{{student.id}}</td>
+    <td>{{student.studentName}}</td>
+    <td>{{student.rollno}}</td>
+  </tr>
+</table>
+<p>{{getGreeting()}}</p>
+<p>Today's date is {{getCurrentDate()}}</p>

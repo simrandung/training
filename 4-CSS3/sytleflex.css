@@ -1,0 +1,86 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+/* Flexbox Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 1200px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+/* Flexbox Items */
+.header, .nav, .main, .sidebar, .footer {
+    padding: 20px;
+    text-align: center;
+}
+
+.header {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.nav {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.main {
+    background-color: #ddd;
+    color: #333;
+    flex: 2;
+}
+
+.sidebar {
+    background-color: #f4f4f4;
+    color: #333;
+    flex: 1;
+}
+
+.footer {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Flexbox Layout for larger screens */
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .header {
+        width: 100%;
+    }
+
+    .nav {
+        width: 20%;
+    }
+
+    .main {
+        width: 60%;
+    }
+
+    .sidebar {
+        width: 20%;
+    }
+
+    .footer {
+        width: 100%;
+    }
+}

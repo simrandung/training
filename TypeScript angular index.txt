@@ -1,0 +1,103 @@
+Typescript and angular 
+
+Day 3
+1.install nodejs
+2.angular installation	
+>npm install -g @angular/cli@16
+>ng new A1
+>ng serve
+default port no of angular :4200
+3.Default component of Angular:
+	appcomponent.ts
+	appcomponent.html
+	appcomonent.css
+	appmodule.ts
+	appcomponentspecs.ts
+Decorators
+	Component Decorator
+Angular Flow From 	
+	App.modules.ts->(bootstrap:[AppComponent])->app.component.ts
+
+Day 4  24-06-2025
+9. forms(login Page and Registration Page)
+
+10. Data Binding
+    a. Interpolations
+    b. Property Binding
+    c. Event Binding
+    d. Two-Way Data Binding
+11. Structural Directives 
+12. Create Custom Components
+13. Angular flow from main.ts 
+14. Bootstrap
+15. Angular with Bootstrap
+16. Difference Between AngularJS and Angular
+17. Pipes
+18. Routing
+19. Dependency Injection in Angular
+20. What is a Service
+21. HttpClient in Angular
+22. JsonServer
+23. Angular-Reactive Forms
+24. Angular-Error-Global-HttpInterceptor
+25. Angular Material
+26. Angular v16 Standalone
+27. Routelevel-Lazyloading
+28. Templates - Binding-Workspace
+29. Directives-Decorators
+30. NestedFormArrays
+31. Custom-Async-Validators
+32. SharedModules
+33. Standalone-interceptor
+34. Rxjs-Standalone
+35. MSAL-Microsoft Authentication Library
+36. MongoDB
+37. Angular with MongoDB
+38. III Tier Architecture Application:
+       UI = Angular
+       Backend = NodeJS and Express JS
+       DB = MongoDB
+  
+
+
+
+
+Questions:
+ -> What is Angular?
+ -> What is TypeScript? Explain about decorators in TypeScript
+ -> How do you set up Angular and create a new Angular project?
+ -> What is Component in Angular?
+ -> What is the @Component decorator in Angular?
+ -> Explain the Angular application flow starting from app.module.ts
+ -> Can You Explain Angular End to End Flow?
+ -> Can you Explain about angular.json file
+ -> Can you explain about package.json
+ -> What is default file structure of an angular project? Explain the purpose of key files
+ -> What are Angular Features?
+ -> What is Data Binding?
+ -> What is Interpolation in Angular?
+ -> What is Property Binding?
+ -> What is Event Binding?
+ -> What is Two Way Data Binding?
+ -> How do you integrated angular with bootstrap?
+ -> What is Pipes in angular?
+ -> What is Routing in angular?
+ -> How do we install routing and implemented that in angular?
+ -> How do we change the port no. ?
+  ->What is Dependency Injection in angular?
+ -> What is service?
+ -> What is Http Client in angular?
+ -> What are Observable-API?
+ -> What is subscribe?
+ -> Difference between angular and angularJS
+ -> How do we Integrate with Angular to JsonServer?
+ -> What is Angular-ReactiveForms?
+ -> What is Error-Handling Angular
+ -> How do we handle Global-Error in Angular?
+ -> What is Angular HttpInterceptor?
+ -> What is Angular Material?
+ -> How do we install Angular Material?
+ -> What are Angular v16 Feature's?
+ -> How do we Install Angular Version 16
+ -> Why Angular v16 is Standalone Application?
+ 

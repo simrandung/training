@@ -1,0 +1,13 @@
+
+Pay as you go
+multi
+rapidly increasing and decreasing the elasticity
+IAM
+
+AWS LAMbda
+
+Storage Class
+ Amazon Simple Storage service->any kind of data can be stored
+create bucket is universal, 
+shared responsibility 
+database services

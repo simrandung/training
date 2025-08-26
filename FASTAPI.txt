@@ -1,0 +1,13 @@
+  FASTAPI
+-> It is a python's framework, used to make api's, it basically uses asynchronous servers.
+-> Asynchronous servers means they don't have to wait for particular task to be finished, they keep on perform the tasks.
+-> It is mainly for high performance API
+->Features of FastAPI
+ -Automatic Documentation:
+ -Python Type Hints
+ -Data Validation (Pydantic model -> A Pydantic model in FastAPI defines the structure and data types of data exchanged in API requests and responses. It serves as a blueprint for data validation, parsing, and serialization within your FastAPI application.
+ -Asynchronous Support
+ -Dependency Injection
+ -Security Features
+->we can define http methods(get,put,post,del) and synchronous/asynchronous endpoints too
+

@@ -1,0 +1,32 @@
+/* Prevent horizontal scroll */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.app-container {
+  height: 100vh;
+}
+
+mat-sidenav {
+  width: 220px;
+}
+
+.main-content {
+  padding: 16px;
+}
+
+mat-toolbar {
+  --mat-toolbar-container-background-color: #fa8ac8; /* Example: Red */
+}
+mat-nav-list{
+    margin-top: 150px;
+    margin-left: 10px;
+}

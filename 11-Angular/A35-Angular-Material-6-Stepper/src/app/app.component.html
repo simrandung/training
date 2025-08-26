@@ -1,0 +1,52 @@
+<mat-horizontal-stepper [linear]="isLinear" #stepper>
+  <!-- Step 1 -->
+  <mat-step [stepControl]="personalFormGroup">
+    <form [formGroup]="personalFormGroup">
+      <ng-template matStepLabel>Personal Details</ng-template>
+      
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>First Name</mat-label>
+        <input matInput formControlName="firstName" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Last Name</mat-label>
+        <input matInput formControlName="lastName" required>
+      </mat-form-field>
+
+      <div>
+        <button mat-button matStepperNext [disabled]="!personalFormGroup.valid">Next</button>
+      </div>
+    </form>
+  </mat-step>
+
+  <!-- Step 2 -->
+  <mat-step [stepControl]="contactFormGroup">
+    <form [formGroup]="contactFormGroup">
+      <ng-template matStepLabel>Contact Info</ng-template>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Phone</mat-label>
+        <input matInput formControlName="phone" required>
+      </mat-form-field>
+
+      <div>
+        <button mat-button matStepperPrevious>Back</button>
+        <button mat-button matStepperNext [disabled]="!contactFormGroup.valid">Next</button>
+      </div>
+    </form>
+  </mat-step>
+
+  <!-- Final Step -->
+  <mat-step>
+    <ng-template matStepLabel>Done</ng-template>
+    <p>You have completed the form!</p>
+    <button mat-button matStepperPrevious>Back</button>
+    <button mat-button (click)="stepper.reset()">Reset</button>
+  </mat-step>
+</mat-horizontal-stepper>

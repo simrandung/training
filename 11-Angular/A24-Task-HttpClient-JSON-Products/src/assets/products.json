@@ -1,0 +1,15 @@
+[{
+    "id":1,
+    "name":"milk",
+    "price": 20
+},
+{
+    "id":2,
+    "name":"cheese",
+    "price":30
+},
+{
+    "id":3,
+    "name":"bread",
+    "price":10
+}]

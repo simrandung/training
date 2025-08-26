@@ -1,0 +1,77 @@
+<div class="background">
+  <div class="form-wrapper">
+    <h2 class="form-title">Add New Recipe</h2>
+
+    <form [formGroup]="recipeForm" (ngSubmit)="addrecipe()" class="recipe-form">
+      <mat-form-field appearance="fill">
+        <mat-label>Title</mat-label>
+        <input matInput formControlName="title" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Category</mat-label>
+        <input matInput formControlName="category" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Image URL</mat-label>
+        <input matInput formControlName="imageUrl" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Ingredients</mat-label>
+        <textarea matInput formControlName="ingredients" required></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Instructions</mat-label>
+        <textarea matInput formControlName="instructions" required></textarea>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" [disabled]="recipeForm.invalid">Add Recipe</button>
+    </form>
+  </div>
+</div>
+
+<hr />
+<div class="recipe-container">
+  <mat-card class="recipe-card" *ngFor="let recipe of recipes; let i = index">
+    <div class="card-content">
+      <div class="image-container">
+        <img [src]="recipe.imageUrl" alt="{{ recipe.title }}" />
+      </div>
+      <div class="text-container">
+        <h3>{{ recipe.title }}</h3>
+        <p><strong>Category:</strong> {{ recipe.category }}</p>
+        <p><strong>Ingredients:</strong> {{ recipe.ingredients }}</p>
+        <p><strong>Instructions:</strong> {{ recipe.instructions }}</p>
+
+        <!-- Optional Buttons -->
+        <div class="button-group">
+          <button mat-stroked-button color="warn" (click)="deleteRecipe(recipe.id)">Delete</button>
+          <button mat-stroked-button color="primary" (click)="editRecipe(i)">Edit</button>
+        </div>
+      </div>
+    </div>
+  </mat-card>
+</div>
+
+
+<!-- <h3 class="section-title">All Recipes</h3>
+<div class="card-container">
+  <mat-card *ngFor="let recipe of recipes; let i = index" class="recipe-card">
+    <img mat-card-image [src]="recipe.imageUrl" alt="{{ recipe.title }}" />
+    <mat-card-title>{{ recipe.title }}</mat-card-title>
+    <mat-card-subtitle>{{ recipe.category }}</mat-card-subtitle>
+    <mat-card-content>
+      <p><strong>Ingredients:</strong> {{ recipe.ingredients }}</p>
+      <p><strong>Instructions:</strong> {{ recipe.instructions }}</p>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-button color="primary" (click)="editRecipe(i)">Edit</button> 
+      <button mat-button color="warn" (click)="deleteRecipe(recipe.id)">Delete</button>
+    </mat-card-actions>
+    </mat-card>
+</div> -->
+
+

@@ -1,0 +1,25 @@
+{
+  "bankAccounts": [
+    {
+      "id": "0ac4",
+      "holderName": " ramraj",
+      "accountNumber": "1234",
+      "balance": 4,
+      "branch": "HYD"
+    },
+    {
+      "id": "74dc",
+      "holderName": " ram",
+      "accountNumber": "1234",
+      "balance": 8888,
+      "branch": "HYD"
+    },
+    {
+      "id": "f638",
+      "holderName": "hh",
+      "accountNumber": "122",
+      "balance": 1222,
+      "branch": "hyd"
+    }
+  ]
+}

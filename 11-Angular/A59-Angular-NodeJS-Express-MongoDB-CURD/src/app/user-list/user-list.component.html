@@ -1,0 +1,10 @@
+
+<app-user-form [user]="selectedUser" [isEdit]="isEdit"></app-user-form>
+<hr />
+<ul>
+  <li *ngFor="let user of users">
+    {{ user.name }} - {{ user.email }}
+    <button (click)="editUser(user)">Edit</button>
+    <button (click)="deleteUser(user._id)">Delete</button>
+  </li>
+</ul>

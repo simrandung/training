@@ -1,0 +1,9 @@
+.dialog-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+mat-dialog-content p {
+  margin-bottom: 8px;
+}

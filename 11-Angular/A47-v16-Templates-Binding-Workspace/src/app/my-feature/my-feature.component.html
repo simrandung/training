@@ -1,0 +1,5 @@
+<h2>{{ featureName }}</h2>
+<div *ngIf="isActive">
+  This content is visible because isActive is true!
+</div>
+<button (click)="toggleActive()">Toggle Visibility</button>

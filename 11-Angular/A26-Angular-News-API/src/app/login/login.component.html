@@ -1,0 +1,23 @@
+<div class="content" role="main">
+
+    <div class="terminal">
+      <form action="post">
+        <div class="form-group">
+          <h2 style="font-weight: 900;color: whitesmoke; align-items: center;text-underline-position: below;">News Login</h2>
+          <label for="username" style="color: antiquewhite; font-weight: 900;">Username </label>
+          <input type="text" class="form-control" name="username" id="username" #uname>
+        </div><br>
+        <div class="form-group">
+          <label for="password" style="color: antiquewhite; font-weight: 900;">Password</label>
+          <input type="password" class="form-control" name="password" id="password" #pass>
+        </div><br>
+  
+        <button type="submit" class="btn btn-warning btn-lg btn-block" style="align-items: center;">
+          <a routerLink="/login" routerLinkActive="router-link-active" (click)='loginpage(uname.value,pass.value)'>Login</a>
+        </button>
+      </form>
+    </div>
+  
+  </div>
+  
+  
